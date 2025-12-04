@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Input Data Layer Selector</title>
+
+  <!-- ArcGIS JS API -->
+  <link rel="stylesheet" href="https://js.arcgis.com/4.30/esri/themes/light/main.css" />
+  <script src="https://js.arcgis.com/4.30/"></script>
+
+  <!-- Calcite Components (styling & layout) -->
+  <link rel="stylesheet" href="https://js.arcgis.com/calcite-components/2.13.2/calcite.css" />
+  <script type="module" src="https://js.arcgis.com/calcite-components/2.13.2/calcite.esm.js"></script>
+  <script nomodule src="https://js.arcgis.com/calcite-components/2.13.2/calcite.js"></script>
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <calcite-shell content-behind>
+    <calcite-shell-panel slot="panel-start" display-mode="dock" position="start" width-scale="m">
+      <calcite-panel heading="Input Data Layers" description="Select one layer to turn on all of its sublayers.">
+        <div id="layerRadios"></div>
+      </calcite-panel>
+    </calcite-shell-panel>
+
+    <div id="viewDiv"></div>
+  </calcite-shell>
+
+  <!-- App logic -->
+  <script src="app.js"></script>
+</body>
+</html>

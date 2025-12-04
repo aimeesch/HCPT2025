@@ -1,0 +1,35 @@
+html,
+body,
+calcite-shell,
+#viewDiv {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--calcite-sans-family);
+}
+
+#viewDiv {
+  position: relative;
+}
+
+#layerRadios {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 4px;
+}
+
+.radio-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.radio-row label {
+  cursor: pointer;
+}
